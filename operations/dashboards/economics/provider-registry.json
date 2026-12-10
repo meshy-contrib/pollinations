@@ -5055,6 +5055,13 @@
       "aliases": []
     },
     {
+      "id": "meshy",
+      "aliases": [],
+      "modelLabels": {
+        "text-to-3d": "meshy/latest"
+      }
+    },
+    {
       "id": "miles-mobility",
       "aliases": []
     },

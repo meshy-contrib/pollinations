@@ -1,5 +1,6 @@
 import type { PricingInput, Usage } from "@shared/registry/registry.ts";
 import { callAssetHarvester } from "./models/assetHarvesterModel.ts";
+import { callMeshy } from "./models/meshyModel.ts";
 import { callRodinFalAPI } from "./models/rodinModel.ts";
 import { callTrellis2Fal } from "./models/trellis2FalModel.ts";
 import { callTrellis2 } from "./models/trellis2Model.ts";
@@ -31,6 +32,8 @@ export async function createAndReturnModel3d(
             return await callRodinFalAPI(prompt, safeParams);
         case "tripo3d/p2":
             return await callTripoP2(prompt, safeParams);
+        case "meshy/latest":
+            return await callMeshy(prompt, safeParams);
         default:
             throw new Error(
                 `3D generation not supported for model: ${safeParams.model}`,
